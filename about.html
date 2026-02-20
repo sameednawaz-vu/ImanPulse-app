@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – ImanPulse</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f5f5;
+      color: #212121;
+      line-height: 1.7;
+    }
+    header {
+      background: #00897B;
+      color: #fff;
+      padding: 28px 20px 20px;
+      text-align: center;
+    }
+    header .logo { font-size: 2rem; font-weight: 700; letter-spacing: 1px; }
+    header p { font-size: 0.95rem; opacity: 0.88; margin-top: 4px; }
+    nav {
+      background: #00695C;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      padding: 10px 20px;
+    }
+    nav a {
+      color: #e0f2f1;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      transition: background 0.2s;
+    }
+    nav a:hover, nav a.active { background: rgba(255,255,255,0.18); }
+    .container {
+      max-width: 820px;
+      margin: 36px auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 40px 48px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    h1 { font-size: 1.8rem; color: #00695C; margin-bottom: 20px; }
+    h2 { font-size: 1.15rem; color: #00897B; margin: 28px 0 10px; }
+    p { margin-bottom: 12px; }
+    .mission {
+      background: #e0f2f1;
+      border-radius: 12px;
+      padding: 22px 26px;
+      margin: 20px 0 28px;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: #00695C;
+      text-align: center;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 16px 0 24px;
+    }
+    .feature-card {
+      background: #f5f5f5;
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .feature-card .icon { font-size: 1.6rem; margin-bottom: 6px; }
+    .feature-card .title {
+      font-weight: 600;
+      color: #00695C;
+      margin-bottom: 4px;
+      font-size: 0.97rem;
+    }
+    .feature-card .desc { font-size: 0.88rem; color: #555; }
+    .version-badge {
+      display: inline-block;
+      background: #00897B;
+      color: #fff;
+      padding: 5px 16px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+    ul { margin: 8px 0 14px 22px; }
+    li { margin-bottom: 6px; }
+    a { color: #00897B; }
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: #888;
+      font-size: 0.82rem;
+    }
+    @media (max-width: 560px) {
+      .features-grid { grid-template-columns: 1fr; }
+      .container { padding: 24px 18px; margin: 16px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ImanPulse</div>
+  <p>Modern Islamic App — Quran · Duas · Quotes</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="support.html">Support</a>
+  <a href="about.html" class="active">About</a>
+</nav>
+
+<div class="container">
+  <h1>About ImanPulse</h1>
+
+  <div class="mission">
+    "A modern Islamic app delivering Quran recitation, Islamic education,
+    and spiritual growth tools for the global Muslim community."
+  </div>
+
+  <h2>What Is ImanPulse?</h2>
+  <p>
+    ImanPulse is a free Android app built with love for the Muslim community.
+    It brings together the most important daily Islamic practices in one
+    clean, easy-to-use app — Quran recitation with synchronized Arabic
+    subtitles, Islamic quotes from authentic sources, and daily Duas.
+  </p>
+  <p>
+    The name <strong>ImanPulse</strong> reflects our purpose: to keep the
+    pulse of Iman (faith) alive in your daily life.
+  </p>
+
+  <h2>Features</h2>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="icon">📖</div>
+      <div class="title">Quran Recitation</div>
+      <div class="desc">
+        Listen to all 114 Surahs with synchronized Arabic LRC subtitles that
+        highlight each verse as it is recited.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">💬</div>
+      <div class="title">Islamic Quotes</div>
+      <div class="desc">
+        Searchable and filterable collection of quotes from the Quran, Hadees,
+        and the great Sahabah — Hazrat Ali, Hazrat Umar, Hazrat Abu Bakr,
+        and Hazrat Usman (R.A.).
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🤲</div>
+      <div class="title">Duas</div>
+      <div class="desc">
+        A curated library of daily Duas for every occasion, with search and
+        category filters for quick access.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">❤️</div>
+      <div class="title">Favorites</div>
+      <div class="desc">
+        Save your favourite Surahs, Duas, and Quotes for instant access
+        from the Settings tab.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">📥</div>
+      <div class="title">Offline Downloads</div>
+      <div class="desc">
+        Download any Surah as an MP3 file for offline listening — no
+        internet required after download.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🌐</div>
+      <div class="title">Arabic &amp; English</div>
+      <div class="desc">
+        Full support for both English and Arabic content and the Arabic
+        script displayed right-to-left where appropriate.
+      </div>
+    </div>
+  </div>
+
+  <h2>Our Mission</h2>
+  <p>
+    Our mission is simple: make authentic Islamic content accessible,
+    beautiful, and easy to use for every Muslim — regardless of their
+    background or technical experience.
+  </p>
+
+  <h2>Technology</h2>
+  <p>ImanPulse is built with:</p>
+  <ul>
+    <li><strong>Flutter</strong> — for a fast, native experience on Android</li>
+    <li><strong>Firebase Analytics</strong> — for anonymous usage insights to improve the app</li>
+    <li><strong>just_audio</strong> — for smooth, high-quality audio playback</li>
+    <li>All Quran content and Islamic data is bundled locally for offline reliability</li>
+  </ul>
+
+  <h2>Version</h2>
+  <p><span class="version-badge">Version 1.0.0</span></p>
+  <p style="margin-top:10px;">
+    This is the first public release of ImanPulse. It is the beginning of an
+    ongoing journey to serve the Muslim community with a quality Islamic app.
+  </p>
+
+  <h2>The Team</h2>
+  <p>
+    ImanPulse is developed and maintained by the <strong>ImanPulse Team</strong>.
+    We are a small team with a big intention.
+  </p>
+  <p>
+    Questions or feedback? Email us at
+    <a href="mailto:sameednawaz1@gmail.com">sameednawaz1@gmail.com</a>.
+  </p>
+</div>
+
+<footer>
+  &copy; 2026 ImanPulse Team &nbsp;|&nbsp;
+  <a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp;
+  <a href="terms.html">Terms of Service</a> &nbsp;|&nbsp;
+  <a href="support.html">Support</a>
+</footer>
+
+</body>
+</html>
