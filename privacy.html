@@ -80,7 +80,7 @@
 </header>
 
 <nav>
-  <a href="index.html">Home</a>
+  <a href="home.html">Home</a>
   <a href="privacy.html" class="active">Privacy Policy</a>
   <a href="terms.html">Terms of Service</a>
   <a href="support.html">Support</a>
@@ -89,12 +89,14 @@
 
 <div class="container">
   <h1>Privacy Policy</h1>
-  <p class="last-updated">Last updated: 20 February 2026</p>
+  <p class="last-updated">Last updated: 28 February 2026</p>
 
   <div class="highlight">
     ImanPulse does <strong>not</strong> require you to create an account. We do
-    <strong>not</strong> collect your name, email address, phone number, location,
-    or any personally identifiable information directly.
+    <strong>not</strong> collect your name, email address, phone number, or any
+    personally identifiable information. Your GPS location, if accessed, is
+    processed <strong>entirely on your device</strong> and is never transmitted
+    to us or any third party.
   </div>
 
   <h2>1. Who We Are</h2>
@@ -115,8 +117,9 @@
     <li>App events (e.g. screen views, button taps)</li>
     <li>Device model and operating system version</li>
     <li>App version</li>
-    <li>General country / region (not precise location)</li>
+    <li>General country / region (not precise GPS location)</li>
     <li>Session duration and engagement metrics</li>
+    <li>An anonymous Firebase app instance ID (cannot identify you personally)</li>
   </ul>
   <p>
     This data is <strong>anonymous and aggregated</strong>. It cannot be used to
@@ -131,16 +134,22 @@
   </p>
   <ul>
     <li>
+      <strong>Prayer preferences:</strong> Your selected city, GPS coordinates
+      (if you used auto-detect), prayer calculation method, and madhab
+      (Hanafi / Standard) — saved in local app storage to remember your
+      settings between sessions.
+    </li>
+    <li>
       <strong>Favorites:</strong> The Surahs, Duas, and Islamic Quotes you have
       liked (saved as a list of IDs in your device's local storage).
     </li>
     <li>
       <strong>Downloaded audio files:</strong> Surah MP3 files you choose to
-      download for offline playback are saved to your device storage.
+      download for offline playback are saved to your device's storage.
     </li>
     <li>
       <strong>App preferences:</strong> Minor UI state stored locally (e.g.
-      scroll position, last selected filters).
+      last selected filters, scroll position).
     </li>
   </ul>
 
@@ -152,52 +161,110 @@
     other files on your device.
   </p>
 
-  <h2>2d. Notifications</h2>
+  <h2>2d. Location Permission</h2>
   <p>
-    ImanPulse may display <strong>local notifications</strong> on your device.
-    These notifications are generated entirely on your device and no notification
-    content or data is sent to any external server.
+    When you use <strong>Prayer Times</strong>, the app may request access to
+    your device's GPS location to automatically determine your city and apply
+    the correct prayer calculation method. Your GPS coordinates are:
+  </p>
+  <ul>
+    <li>Obtained from your device hardware</li>
+    <li>Used <em>only</em> for on-device prayer time calculation via the adhan library</li>
+    <li>Saved in your device's local app storage to avoid re-requesting GPS each time</li>
+    <li><strong>Never uploaded to any server — by us or any third party</strong></li>
+  </ul>
+  <p>
+    You may also select your city manually from the city picker without granting
+    location permission at all. Location access can be revoked at any time from
+    Android Settings → Apps → ImanPulse → Permissions.
+  </p>
+
+  <h2>2e. Local Notifications</h2>
+  <p>
+    ImanPulse may display <strong>local notifications</strong> on your device
+    (e.g. prayer time reminders). These are generated entirely on your device.
+    No notification content or any related data is sent to any external server.
   </p>
 
   <h2>3. Data We Do NOT Collect</h2>
   <ul>
     <li>Your name, email, phone number, or any account information</li>
-    <li>Your precise GPS location</li>
+    <li>Your GPS coordinates (processed on-device only; never transmitted)</li>
     <li>Payment or financial information</li>
     <li>Contacts, messages, or any other app data on your device</li>
     <li>Camera or microphone data</li>
+    <li>Social media profiles or activity</li>
   </ul>
 
-  <h2>4. Third-Party Services</h2>
-  <p>We use the following third-party services that may process data according to their own policies:</p>
+  <h2>4. Third-Party Services &amp; Network Connections</h2>
+  <p>
+    ImanPulse contacts the following external servers. In each case your
+    <strong>IP address</strong> is visible to the server as part of a standard
+    HTTP request — this is how the internet works and is not unique to our app.
+    No personal information is intentionally transmitted.
+  </p>
   <ul>
     <li>
-      <strong>Google Firebase Analytics</strong> —
-      <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a>
+      <strong>Google Firebase Analytics</strong> — anonymous usage data as
+      described in section 2a. Governed by
+      <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>.
     </li>
     <li>
-      <strong>Google Play Services</strong> — for app distribution and update delivery
+      <strong>Google Drive (drive.google.com)</strong> — Quran recitation audio
+      files are streamed and downloaded from Google Drive. Your device connects
+      to Google's servers to fetch the audio file you request. Google may log
+      standard HTTP request metadata (IP address, timestamp, file ID) under
+      their own
+      <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>.
+      We do not receive or store any information from these requests.
+    </li>
+    <li>
+      <strong>Al-Adhan API (api.aladhan.com)</strong> — when you open the
+      Islamic Calendar page, the app calls
+      <code>api.aladhan.com/v1/gToHCalendar/{month}/{year}</code> to retrieve
+      accurate Hijri dates for the selected month. Only the <strong>month
+      number and year</strong> are sent — no personal data, no location, no
+      device ID. If this request fails (offline), the app falls back to a
+      built-in calculation. Governed by
+      <a href="https://aladhan.com/terms-and-conditions" target="_blank">Al-Adhan Terms</a>.
+    </li>
+    <li>
+      <strong>Google Play Services</strong> — for app distribution and update
+      delivery.
     </li>
   </ul>
 
-  <h2>5. Children's Privacy</h2>
+  <h2>5. Sharing Content</h2>
+  <p>
+    The app includes a <strong>Share</strong> button on Quotes and Duas cards.
+    When you tap it, your device's native share sheet opens — this is a
+    standard Android feature. The content you share goes wherever you choose
+    to send it (WhatsApp, email, etc.). ImanPulse does not intercept, log, or
+    receive any information about what you share or with whom.
+  </p>
+
+  <h2>6. Children's Privacy</h2>
   <p>
     ImanPulse is suitable for all ages. We do not knowingly collect personal
     information from children under 13. Since we do not collect personal
-    information from any user at all, there is no special risk to minors.
+    information from any user, there is no special risk to minors.
   </p>
 
-  <h2>6. Your Rights</h2>
+  <h2>7. Your Rights</h2>
   <p>You have the right to:</p>
   <ul>
     <li>
-      <strong>Delete your favorites data</strong> — uninstalling the app removes
-      all locally stored data from your device.
+      <strong>Delete all local data</strong> — uninstalling the app removes all
+      locally stored data (preferences, favorites, downloaded audio) from your device.
     </li>
     <li>
-      <strong>Opt out of Firebase Analytics</strong> — you can disable analytics
+      <strong>Revoke location permission</strong> — go to Android Settings →
+      Apps → ImanPulse → Permissions → Location → Deny.
+    </li>
+    <li>
+      <strong>Opt out of Firebase Analytics</strong> — disable analytics
       tracking through your device's Google account settings under "Ads
-      personalisation" or by disabling "Usage &amp; diagnostics" in Android
+      personalisation" or by turning off "Usage &amp; diagnostics" in Android
       settings.
     </li>
     <li>
@@ -206,7 +273,7 @@
     </li>
   </ul>
 
-  <h2>7. Data Retention</h2>
+  <h2>8. Data Retention</h2>
   <p>
     We do not store your data on our servers. Analytics data retained by Google
     Firebase is subject to
@@ -216,14 +283,14 @@
     (default: 2 months for event data, 14 months for user data).
   </p>
 
-  <h2>8. Changes to This Policy</h2>
+  <h2>9. Changes to This Policy</h2>
   <p>
     We may update this Privacy Policy from time to time. When we do, we will
     update the "Last updated" date at the top of this page. Continued use of
     ImanPulse after changes constitutes acceptance of the updated policy.
   </p>
 
-  <h2>9. Contact Us</h2>
+  <h2>10. Contact Us</h2>
   <p>
     If you have any questions about this Privacy Policy, please contact the
     ImanPulse Team at:<br />

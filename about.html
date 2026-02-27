@@ -107,11 +107,11 @@
 
 <header>
   <div class="logo">ImanPulse</div>
-  <p>Modern Islamic App — Quran · Duas · Quotes</p>
+  <p>Modern Islamic App — Quran · Prayer Times · Duas · Quotes · Islamic Calendar</p>
 </header>
 
 <nav>
-  <a href="index.html">Home</a>
+  <a href="home.html">Home</a>
   <a href="privacy.html">Privacy Policy</a>
   <a href="terms.html">Terms of Service</a>
   <a href="support.html">Support</a>
@@ -122,8 +122,8 @@
   <h1>About ImanPulse</h1>
 
   <div class="mission">
-    "A modern Islamic app delivering Quran recitation, Islamic education,
-    and spiritual growth tools for the global Muslim community."
+    "A modern Islamic app delivering Quran recitation, accurate prayer times,
+    Islamic education, and spiritual growth tools for the global Muslim community."
   </div>
 
   <h2>What Is ImanPulse?</h2>
@@ -131,7 +131,8 @@
     ImanPulse is a free Android app built with love for the Muslim community.
     It brings together the most important daily Islamic practices in one
     clean, easy-to-use app — Quran recitation with synchronized Arabic
-    subtitles, Islamic quotes from authentic sources, and daily Duas.
+    subtitles, accurate prayer times with location detection, Islamic Calendar,
+    Daily Reminders, Islamic quotes from authentic sources, and daily Duas.
   </p>
   <p>
     The name <strong>ImanPulse</strong> reflects our purpose: to keep the
@@ -145,7 +146,33 @@
       <div class="title">Quran Recitation</div>
       <div class="desc">
         Listen to all 114 Surahs with synchronized Arabic LRC subtitles that
-        highlight each verse as it is recited.
+        highlight each verse as it is recited. Toggle highlighting on or off
+        with the new highlight button in the player.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🕌</div>
+      <div class="title">Prayer Times</div>
+      <div class="desc">
+        Accurate prayer times powered by the adhan calculation engine. Supports
+        GPS auto-detection and a city picker with 30 world cities. Shows your
+        current and next prayer with a live countdown.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">📅</div>
+      <div class="title">Islamic Calendar</div>
+      <div class="desc">
+        Full Hijri calendar on the home screen — always know the Islamic date,
+        month, and Hijri year at a glance.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">💡</div>
+      <div class="title">Daily Reminders</div>
+      <div class="desc">
+        A new reminder from the Quran or Sunnah every day, refreshed
+        automatically. Read more or copy to share with others.
       </div>
     </div>
     <div class="feature-card">
@@ -177,16 +204,24 @@
       <div class="icon">📥</div>
       <div class="title">Offline Downloads</div>
       <div class="desc">
-        Download any Surah as an MP3 file for offline listening — no
-        internet required after download.
+        Download any Surah as an MP3 for offline listening. Delete downloaded
+        audio directly from within the Surah player — no file manager needed.
       </div>
     </div>
     <div class="feature-card">
       <div class="icon">🌐</div>
       <div class="title">Arabic &amp; English</div>
       <div class="desc">
-        Full support for both English and Arabic content and the Arabic
-        script displayed right-to-left where appropriate.
+        Full support for both English and Arabic content with right-to-left
+        text rendering where appropriate.
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="icon">📍</div>
+      <div class="title">Location &amp; City Picker</div>
+      <div class="desc">
+        Use GPS to auto-detect your location or manually select from 30 world
+        cities. The correct prayer calculation method is applied automatically.
       </div>
     </div>
   </div>
@@ -202,17 +237,30 @@
   <p>ImanPulse is built with:</p>
   <ul>
     <li><strong>Flutter</strong> — for a fast, native experience on Android</li>
+    <li><strong>adhan</strong> — the industry-standard Islamic prayer times calculation library</li>
     <li><strong>Firebase Analytics</strong> — for anonymous usage insights to improve the app</li>
     <li><strong>just_audio</strong> — for smooth, high-quality audio playback</li>
-    <li>All Quran content and Islamic data is bundled locally for offline reliability</li>
+    <li><strong>geolocator</strong> — for GPS-based location detection</li>
+    <li>All Quran content, LRC subtitles, Duas, and Islamic data are bundled locally for offline reliability</li>
   </ul>
 
   <h2>Version</h2>
-  <p><span class="version-badge">Version 1.0.0</span></p>
-  <p style="margin-top:10px;">
-    This is the first public release of ImanPulse. It is the beginning of an
-    ongoing journey to serve the Muslim community with a quality Islamic app.
-  </p>
+  <p><span class="version-badge">Version 1.1.0</span></p>
+
+  <h2>Version History</h2>
+  <ul>
+    <li>
+      <strong>v1.1.0</strong> (February 2026) — Prayer Times with adhan engine &amp;
+      location detection; Islamic Calendar; Daily Reminders; subtitle highlight
+      toggle; in-app audio delete; cleaner home screen AppBar; beautiful location
+      dialogs replacing SnackBars.
+    </li>
+    <li>
+      <strong>v1.0.0</strong> (February 2026) — First public release: Quran recitation
+      with synchronized LRC subtitles, Islamic Quotes, Duas, Favorites, offline
+      audio download.
+    </li>
+  </ul>
 
   <h2>The Team</h2>
   <p>
